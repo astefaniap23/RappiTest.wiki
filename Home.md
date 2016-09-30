@@ -1,4 +1,7 @@
-Welcome to the RappiTest wiki!
+# Welcome to the RappiTest wiki!
 
 
-For see my MockUp click [here](https://ninjamock.com/s/GS9QF). Made in NinjaMock
+For see my MockUp click [here](https://ninjamock.com/s/GS9QF).
+ Made in NinjaMoc
+
+![](https://github.com/astefaniap23/RappiTest/blob/master/app/src/main/res/drawable/rappitest.png)
